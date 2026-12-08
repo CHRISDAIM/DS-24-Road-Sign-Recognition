@@ -1,0 +1,6 @@
+.cache/
+.model.joblib
+__pycache__/
+.venv/
+
+example.png
